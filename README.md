@@ -1,8 +1,7 @@
 # Ex.No.7 – Development of a Prompt-Based Application for Personal Needs Using Large Language Models
 
-## Date: 30/08/2026
-## Name : Ranjith Ganesh B.
-## Register No.: 212223060222
+## Name : Rakesh Kumar
+## Register No.: 212225060216
 
 # Aim:
 
